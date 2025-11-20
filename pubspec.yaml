@@ -1,0 +1,51 @@
+name: e_telur
+description: A modern Flutter mobile app for e-telur login/signup UI
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # For Icons
+  cupertino_icons: ^1.0.6
+
+  # State management (optional, recommended)
+  provider: ^6.0.5
+
+  # HTTP request (opsional untuk login API)
+  http: ^1.2.1
+  image_picker: ^1.2.1
+  shared_preferences: ^2.5.3
+  flutter_rating_bar: ^4.0.1
+
+  # Location services
+  geolocator: ^12.0.0
+
+  # URL launcher for maps
+  url_launcher: ^6.2.6
+
+  # Firebase for push notifications
+  firebase_core: ^3.3.0
+  firebase_messaging: ^15.0.4
+
+  # Local notifications
+  flutter_local_notifications: ^17.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^3.0.2
+
+flutter:
+
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
